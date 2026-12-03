@@ -1,0 +1,10 @@
+results/
+/results.json/
+/eval_results.json/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+solution/.cache/
+snapshots/0*/
+/snapshots_zip/
